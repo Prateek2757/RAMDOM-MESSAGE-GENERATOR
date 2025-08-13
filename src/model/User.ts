@@ -1,4 +1,4 @@
-import mongoose, { Schema, Document, mongo } from "mongoose";
+import mongoose, { Schema, Document } from "mongoose";
 
 export interface message extends Document {
   content: string;
@@ -62,8 +62,7 @@ const UserSchema: Schema<User> = new Schema({
   messages: [MessSchema],
 });
 
-const UserModel = mongoose.models.User || mongoose.model<User>("User", UserSchema);
+const UserModel =
+  mongoose.models.User || mongoose.model<User>("User", UserSchema);
 
-
-  export default UserModel;
-
+export default UserModel;

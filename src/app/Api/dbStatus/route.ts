@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import mongoose from 'mongoose';
-import { connect } from '../../../lib/dbConnect';
+import connect  from '../../../lib/dbConnect';
 
 // Named export for the GET method
 export async function GET() {
